@@ -4,5 +4,5 @@ Thời gian dự kiến: 10 giờ/người. Thời gian thực tế ghi sau mỗ
 
 | Ngày | Thành viên | Công việc đã làm | Bắt đầu–kết thúc | Số giờ thực tế | Minh chứng/commit |
 |---|---|---|---|---:|---|
-|  | 24110377 |  |  |  |  |
-|  | 24110313 |  |  |  |  |
+|  | Phạm Long Tứ (24110377) |  |  |  |  |
+|  | Lê Chí Quốc (24110313) |  |  |  |  |
