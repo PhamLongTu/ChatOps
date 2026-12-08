@@ -7,7 +7,7 @@
 - `docs/architecture.md`: chức năng, luồng xử lý, quyền và sơ đồ.
 - `docs/aws-foundation.md`: các bước thiết lập và tiêu chí kiểm tra trên Learner Lab.
 - `docs/evidence-guide.md`: hướng dẫn chụp ảnh thật cho báo cáo.
-- `docs/week-1-report-updated-v2.docx`: báo cáo Word có tên, phân công và ảnh chụp thật do sinh viên cung cấp.
+- `docs/week-1-report-updated-v3.docx`: báo cáo Word có phân công ở đầu và ảnh chụp thật do sinh viên cung cấp.
 - `docs/week-1-report.md`: nội dung báo cáo và trạng thái đã xác minh.
 - `diagrams/architecture.svg`: sơ đồ thiết kế, không phải ảnh minh chứng triển khai.
 
