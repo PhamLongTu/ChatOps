@@ -7,7 +7,8 @@
 - `docs/architecture.md`: chức năng, luồng xử lý, quyền và sơ đồ.
 - `docs/aws-foundation.md`: các bước thiết lập và tiêu chí kiểm tra trên Learner Lab.
 - `docs/evidence-guide.md`: hướng dẫn chụp ảnh thật cho báo cáo.
-- `docs/week-1-report.md`: nội dung báo cáo ngắn, chỉ cập nhật kết quả đã xác minh.
+- `docs/week-1-report.docx`: báo cáo Word có ảnh chụp thật do sinh viên cung cấp.
+- `docs/week-1-report.md`: nội dung báo cáo và trạng thái đã xác minh.
 - `diagrams/architecture.svg`: sơ đồ thiết kế, không phải ảnh minh chứng triển khai.
 
 ## Giới hạn đề tài
@@ -16,4 +17,4 @@ Chỉ dùng `us-east-1` hoặc `us-west-2`. Dùng `LabRole` và `LabInstanceProf
 
 ## Trạng thái
 
-Thiết kế và tài liệu có thể chuẩn bị trước. Các mục AWS, Telegram và ảnh minh chứng chỉ chuyển sang **đã hoàn thành** sau khi kiểm tra trên tài khoản thật.
+Đã kiểm tra VPC, sáu subnet, LabRole/LabInstanceProfile, bucket S3 và tag; đã nhận ảnh Telegram của bot ChatOps (`@AWSOps_bot`). Webhook và lệnh bot chưa triển khai. Thời gian thực tế của hai thành viên cần xác nhận trong worklog trước khi nộp.

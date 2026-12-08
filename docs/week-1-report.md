@@ -1,4 +1,4 @@
-# Báo cáo tuần 1 — bản nháp chờ minh chứng
+# Báo cáo tuần 1 — nội dung kiểm chứng
 
 **Đề tài:** ChatOps: điều khiển và giám sát hạ tầng AWS qua bot Telegram  
 **Nhóm:** 24110377 (trưởng nhóm), 24110313  
@@ -15,17 +15,17 @@ Tuần 1 tìm hiểu Telegram Bot API, API Gateway, Lambda, EC2, CloudWatch, SNS
 Telegram gửi webhook đến API Gateway và Lambda. Lambda xác thực người gửi, lọc EC2 theo tag và xử lý lệnh. Lệnh bật/tắt cần xác nhận hai bước. CloudWatch chuyển cảnh báo qua SNS đến Lambda gửi tin Telegram. Token được giữ trong Secrets Manager nếu quyền lab cho phép.
 
 **Hình 1:** Sơ đồ kiến trúc thiết kế (`diagrams/architecture.svg`).  
-**Hình 2:** Ảnh thật AWS Console thể hiện Account ID, region và thời gian — chờ người dùng cung cấp.
+**Hình 2:** Ảnh thật AWS Console thể hiện Account ID `019191924926`, region `us-east-1` và thời gian 21:07 ngày 08/12/2026 — `evidence/week-1/01-console-region-account.png`.
 
 ## 3. Nền tảng AWS và kết quả kiểm tra
 
 | Hạng mục | Kết quả đã xác minh | Ảnh |
 |---|---|---|
-| VPC và subnet | Chờ kiểm tra | H2, H3 |
-| LabRole/LabInstanceProfile | Chờ kiểm tra | H4 |
-| S3 bucket và Block Public Access | Chờ kiểm tra | H5 |
-| Tag Project/Owner | Chờ kiểm tra | H6 |
-| Telegram bot | Chờ tạo và kiểm tra | H7 |
+| VPC và subnet | VPC mặc định `vpc-0c3d121066fea9efd`, CIDR `172.31.0.0/16`, 6 subnet | H2, H3 |
+| LabRole/LabInstanceProfile | Có `LabRole` và `LabInstanceProfile` | H4 |
+| S3 bucket và Block Public Access | Đã tạo `chatops-019191924926-week1`, `us-east-1`; chặn public: On | H5 |
+| Tag Project/Owner | S3 có `Project=ChatOps`, `Owner=24110377-24110313` | H6 |
+| Telegram bot | Tên ChatOps, username `@AWSOps_bot`; ảnh cho thấy đã gửi `/start` nhưng bot chưa phản hồi | H7 |
 | EC2 thử nghiệm, nếu tạo | Chờ kiểm tra | H8 |
 
 ## 4. Phân công và thời gian
