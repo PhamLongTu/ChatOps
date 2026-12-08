@@ -3,7 +3,6 @@
 **Đề tài:** ChatOps: điều khiển và giám sát hạ tầng AWS qua bot Telegram  
 **Nhóm:** Phạm Long Tứ (24110377, trưởng nhóm), Lê Chí Quốc (24110313)  
 **Thời gian dự kiến:** 10 giờ/sinh viên  
-**Thời gian thực tế:** điền từ worklog sau khi hoàn tất  
 **Hạn báo cáo:** 15:00 ngày 11/12/2026
 
 ## 1. Mục tiêu và công việc
@@ -30,10 +29,10 @@ Telegram gửi webhook đến API Gateway và Lambda. Lambda xác thực ngườ
 
 ## 4. Phân công và thời gian
 
-| Thành viên | Việc phụ trách | Dự kiến | Thực tế |
-|---|---|---:|---:|
-| Phạm Long Tứ (24110377) | Tìm hiểu Telegram/API Gateway/Lambda; thiết kế luồng lệnh, xác thực và xác nhận hai bước; vẽ sơ đồ, tổng hợp báo cáo | 10 giờ | Chờ ghi |
-| Lê Chí Quốc (24110313) | Tìm hiểu EC2/CloudWatch/SNS/S3; kiểm tra VPC, subnet, LabRole; tạo và gắn tag S3, thu ảnh AWS | 10 giờ | Chờ ghi |
+| Thành viên | Việc phụ trách | Dự kiến |
+|---|---|---:|
+| Phạm Long Tứ (24110377) | Tìm hiểu Telegram/API Gateway/Lambda; thiết kế luồng lệnh, xác thực và xác nhận hai bước; vẽ sơ đồ, tổng hợp báo cáo | 10 giờ |
+| Lê Chí Quốc (24110313) | Tìm hiểu EC2/CloudWatch/SNS/S3; kiểm tra VPC, subnet, LabRole; tạo và gắn tag S3, thu ảnh AWS | 10 giờ |
 
 Chỉ ghi giờ thực tế từ công việc đã làm. Ghi rõ phần dùng AI để tham khảo, tạo nháp hoặc hỗ trợ mã nguồn và cách nhóm kiểm tra lại.
 
