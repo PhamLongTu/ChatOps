@@ -2,15 +2,14 @@
 
 **Đề tài:** ChatOps: điều khiển và giám sát hạ tầng AWS qua bot Telegram  
 **Nhóm:** Phạm Long Tứ (24110377, trưởng nhóm), Lê Chí Quốc (24110313)  
-**Thời gian dự kiến:** 10 giờ/sinh viên  
 **Hạn báo cáo:** 15:00 ngày 11/12/2026
 
 ## Phân công nhiệm vụ tuần 1
 
-| Thành viên | Nhiệm vụ được phân công |
-|---|---|
-| Phạm Long Tứ (24110377) | Nghiên cứu Telegram, API Gateway và Lambda; thiết kế luồng lệnh, xác thực và xác nhận hai bước; vẽ sơ đồ, tổng hợp báo cáo. |
-| Lê Chí Quốc (24110313) | Nghiên cứu EC2, CloudWatch, SNS và S3; kiểm tra VPC, subnet, LabRole; tạo và gắn tag bucket S3, thu ảnh AWS. |
+| Thành viên | Phân công dự kiến | Giờ dự kiến |
+|---|---|---:|
+| Phạm Long Tứ (24110377) | Nghiên cứu Telegram, API Gateway và Lambda; thiết kế luồng lệnh, xác thực và xác nhận hai bước; vẽ sơ đồ, tổng hợp báo cáo. | 10 tiếng |
+| Lê Chí Quốc (24110313) | Nghiên cứu EC2, CloudWatch, SNS và S3; kiểm tra VPC, subnet, LabRole; tạo và gắn tag bucket S3, thu ảnh AWS. | 10 tiếng |
 
 ## 1. Mục tiêu và công việc
 
