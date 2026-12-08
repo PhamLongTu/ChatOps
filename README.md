@@ -9,6 +9,7 @@
 - `docs/evidence-guide.md`: hướng dẫn chụp ảnh thật cho báo cáo.
 - `docs/week-1-report.docx`: báo cáo Word có phân công và 10 tiếng dự kiến/người ở đầu, cùng ảnh chụp thật.
 - `docs/week-1-report.md`: nội dung báo cáo và trạng thái đã xác minh.
+- `docs/week-1-submission.md`: Markdown ngắn để dán vào biểu mẫu báo cáo tuần 1.
 - `diagrams/architecture.svg`: sơ đồ thiết kế, không phải ảnh minh chứng triển khai.
 
 ## Giới hạn đề tài
