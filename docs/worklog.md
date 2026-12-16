@@ -1,5 +1,13 @@
 # Nhật ký ChatOps
 
+## Tổng hợp giờ thực tế
+
+| Thành viên | Tuần 1 (08/12/2026) | Tuần 2 (16/12/2026) | Tổng thực tế |
+|---|---:|---:|---:|
+| Phạm Long Tứ (24110377) | 9 tiếng | 10 tiếng | 19 tiếng |
+| Lê Chí Quốc (24110313) | 9 tiếng | 10 tiếng | 19 tiếng |
+| **Tổng giờ công** | **18 tiếng** | **20 tiếng** | **38 tiếng** |
+
 ## Tuần 1
 
 Thời gian dự kiến cho tuần 1:
