@@ -1,21 +1,42 @@
-# ChatOps trên Telegram — tuần 1
+# ChatOps trên Telegram
 
-Đề tài: điều khiển và giám sát hạ tầng AWS qua bot Telegram. Tuần 1 tập trung tìm hiểu dịch vụ, thiết kế kiến trúc, vẽ sơ đồ và thiết lập nền tảng VPC, LabRole, S3, tag trên AWS Learner Lab.
+Nhóm dùng bot **@AWSOps_bot** để xem, bật và dừng máy EC2 trong AWS Academy Learner Lab tại us-east-1. Telegram gửi yêu cầu qua API Gateway đến Lambda. Hàm kiểm tra người gửi và tag của máy trước khi gọi EC2 qua Boto3.
 
-## Tài liệu
+## Lệnh Telegram
 
-- `docs/architecture.md`: chức năng, luồng xử lý, quyền và sơ đồ.
-- `docs/aws-foundation.md`: các bước thiết lập và tiêu chí kiểm tra trên Learner Lab.
-- `docs/evidence-guide.md`: hướng dẫn chụp ảnh thật cho báo cáo.
-- `docs/week-1-report.docx`: báo cáo Word có phân công và 10 tiếng dự kiến/người ở đầu, cùng ảnh chụp thật.
-- `docs/week-1-report.md`: nội dung báo cáo và trạng thái đã xác minh.
-- `docs/week-1-submission.md`: Markdown ngắn để dán vào biểu mẫu báo cáo tuần 1.
-- `diagrams/architecture.svg`: sơ đồ thiết kế, không phải ảnh minh chứng triển khai.
+| Lệnh | Kết quả |
+|---|---|
+| `/start`, `/help` | Hiện hướng dẫn |
+| `/list` | Liệt kê máy có đúng hai tag của nhóm |
+| `/status <id>` | Xem trạng thái máy, dùng ID đầy đủ gồm tiền tố `i-` |
+| `/start <id>`, `/stop <id>` | Tạo yêu cầu bật hoặc dừng máy |
+| `/confirm <mã>` | Xác nhận trong 60 giây, dùng một lần |
+| `/cancel` | Hủy yêu cầu đang chờ |
 
-## Giới hạn đề tài
+## Chạy kiểm thử trên Windows
 
-Chỉ dùng `us-east-1` hoặc `us-west-2`. Dùng `LabRole` và `LabInstanceProfile` có sẵn; không tạo IAM user hay role mới. Gắn `Project` và `Owner` cho tài nguyên. Dừng hoặc xóa tài nguyên sau buổi làm việc và ghi chi phí cuối đợt. Không đưa token, khóa, mật khẩu hay file `.env` lên Git.
+Từ thư mục gốc của dự án, chạy các lệnh sau trong PowerShell với Python 3.13.
 
-## Trạng thái
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m pytest tests -v
+```
 
-Đã kiểm tra VPC, sáu subnet, LabRole/LabInstanceProfile, bucket S3 và tag; đã nhận ảnh Telegram của bot ChatOps (`@AWSOps_bot`). Webhook và lệnh bot chưa triển khai. Thời gian thực tế của hai thành viên cần xác nhận trong worklog trước khi nộp.
+Các bài kiểm thử mô phỏng AWS. Xem [kết quả kiểm thử](docs/test-results.md) để phân biệt với các thao tác trên EC2 thật.
+
+## Tiến độ và tài liệu
+
+| Tuần | Kết quả | Báo cáo | Minh chứng |
+|---|---|---|---|
+| 1 | Thiết kế kiến trúc, kiểm tra VPC, IAM, tạo S3 và gắn tag | [Word](docs/week-1-report.docx) · [Markdown](docs/week-1-report.md) | [Ảnh tuần 1](evidence/week-1/) |
+| 2 | Kết nối webhook, điều khiển EC2, xác nhận qua DynamoDB và kiểm tra CloudWatch | [Word](docs/week-2-report.docx) · [Markdown](docs/week-2-report.md) | [17 ảnh tuần 2](evidence/week-2/) |
+
+Tuần 3 dự kiến gửi cảnh báo từ CloudWatch Alarm qua SNS và Lambda đến Telegram.
+
+- [Phân công và giờ dự kiến](docs/worklog.md)
+- [Kiến trúc](docs/architecture.md) và [sơ đồ](diagrams/architecture.svg)
+- [Nền tảng Learner Lab](docs/aws-foundation.md) và [hướng dẫn triển khai](docs/deployment-guide.md)
+- [Hướng dẫn chụp ảnh](docs/evidence-guide.md)
+
+Lab giới hạn ở us-east-1 hoặc us-west-2. Dùng LabRole và LabInstanceProfile có sẵn khi cần. Gắn tag Project và Owner, dừng máy sau buổi thử và theo dõi ngân sách. Giữ token, khóa và tệp .env ngoài Git.

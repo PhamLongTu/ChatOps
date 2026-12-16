@@ -7,3 +7,6 @@ __pycache__/
 .venv/
 evidence/week-1/private/
 ~$*.docx
+
+.pytest_cache/
+evidence/week-2/private/
