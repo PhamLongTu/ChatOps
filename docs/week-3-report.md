@@ -14,10 +14,10 @@ CloudWatch Alarm → SNS (chatops-alerts) → Lambda (chatops-alert-handler) →
 
 ## 2. Phân công
 
-| Thành viên | MSSV | Nhiệm vụ |
-|---|---|---|
-| Lê Chí Quốc | 24110313 | Viết và triển khai Lambda; cấu hình biến môi trường, Secrets Manager, SNS trigger; tạo alarm; kiểm thử và thu thập minh chứng |
-| Phạm Long Tứ | 24110377 | Rà soát thiết kế luồng; đối chiếu cấu hình alarm/topic và kết quả kiểm thử; phối hợp hoàn thiện tài liệu, kiểm tra trước khi nộp |
+| Thành viên | MSSV | Nhiệm vụ | Thời gian |
+|---|---|---|---|
+| Lê Chí Quốc | 24110313 | Viết và triển khai Lambda; cấu hình biến môi trường, Secrets Manager, SNS trigger; tạo alarm; kiểm thử và thu thập minh chứng | 10 tiếng |
+| Phạm Long Tứ | 24110377 | Rà soát thiết kế luồng; đối chiếu cấu hình alarm/topic và kết quả kiểm thử; phối hợp hoàn thiện tài liệu, kiểm tra trước khi nộp | 10 tiếng |
 
 ## 3. Thành phần và cấu hình
 
