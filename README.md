@@ -31,8 +31,7 @@ Các bài kiểm thử mô phỏng AWS. Xem [kết quả kiểm thử](docs/test
 |---|---|---|---|
 | 1 | Thiết kế kiến trúc, kiểm tra VPC, IAM, tạo S3 và gắn tag | [Word](docs/week-1-report.docx) · [Markdown](docs/week-1-report.md) | [Ảnh tuần 1](evidence/week-1/) |
 | 2 | Kết nối webhook, điều khiển EC2, xác nhận qua DynamoDB và kiểm tra CloudWatch | [Word](docs/week-2-report.docx) · [Markdown](docs/week-2-report.md) | [17 ảnh tuần 2](evidence/week-2/) |
-
-Tuần 3 dự kiến gửi cảnh báo từ CloudWatch Alarm qua SNS và Lambda đến Telegram.
+| 3 | Cảnh báo CPU EC2 qua CloudWatch Alarm, SNS, Secrets Manager và Lambda đến Telegram | [Word](docs/week-3-report.docx) · [Markdown](docs/week-3-report.md) | [9 ảnh tuần 3](evidence/week-3/) |
 
 - [Phân công và giờ dự kiến](docs/worklog.md)
 - [Kiến trúc](docs/architecture.md) và [sơ đồ](diagrams/architecture.svg)
