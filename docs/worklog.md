@@ -2,11 +2,11 @@
 
 ## Tổng hợp giờ thực tế
 
-| Thành viên | Tuần 1 (08/12/2026) | Tuần 2 (16/12/2026) | Tuần 3 (25/12/2026) | Tổng thực tế |
-|---|---:|---:|---:|---:|
-| Phạm Long Tứ (24110377) | 9 tiếng | 10 tiếng | 10 tiếng | 29 tiếng |
-| Lê Chí Quốc (24110313) | 9 tiếng | 10 tiếng | 10 tiếng | 29 tiếng |
-| **Tổng giờ công** | **18 tiếng** | **20 tiếng** | **20 tiếng** | **58 tiếng** |
+| Thành viên | Tuần 1 (08/12/2026) | Tuần 2 (16/12/2026) | Tuần 3 (25/12/2026) | Tuần 4 (01/01/2027) | Tổng thực tế |
+|---|---:|---:|---:|---:|---:|
+| Phạm Long Tứ (24110377) | 9 tiếng | 10 tiếng | 10 tiếng | 10 tiếng | 39 tiếng |
+| Lê Chí Quốc (24110313) | 9 tiếng | 10 tiếng | 10 tiếng | 10 tiếng | 39 tiếng |
+| **Tổng giờ công** | **18 tiếng** | **20 tiếng** | **20 tiếng** | **20 tiếng** | **78 tiếng** |
 
 ## Tuần 1
 
@@ -56,3 +56,23 @@ Nhóm thực hiện 20 giờ công trong tuần 3.
 | Phục hồi OK | Khôi phục ngưỡng 70%, alarm trở lại `OK` lúc 18:27:24 UTC | [Telegram](../evidence/week-3/09-telegram-recovered-ok.png) |
 
 [Báo cáo tuần 3](week-3-report.docx) · [Báo cáo Markdown](week-3-report.md) · [Mã nguồn Lambda cảnh báo](../infra/chatops_alert_handler.py)
+
+## Tuần 4 – 01/01/2027
+
+| Thành viên | Phân công | Giờ dự kiến |
+|---|---|---:|
+| Lê Chí Quốc (24110313) | Đối chiếu EC2 và CloudWatch, theo dõi chi phí, thu thập minh chứng và tổng hợp báo cáo. | 10 tiếng |
+| Phạm Long Tứ (24110377) | Rà soát chức năng bot, kiểm tra các lệnh thông thường, cập nhật README và sơ đồ, chuẩn bị trình diễn. | 10 tiếng |
+
+Nhóm dự kiến 20 giờ công trong tuần 4.
+
+| Công việc | Kết quả | Minh chứng |
+|---|---|---|
+| Chi phí và EC2 | Chi phí tháng hiện tại 0,00 USD (dự báo 0,78 USD); máy `chatops-ec2-test` đủ tag, trạng thái Running | [Chi phí](../evidence/week-4/01-cost-and-usage.png) · [EC2](../evidence/week-4/02-ec2-running-tags.png) |
+| Truy vấn qua Telegram | `/help`, `/list`, `/status` trả về đúng hướng dẫn, danh sách và trạng thái `running` | [Help/List](../evidence/week-4/03-telegram-help-list.png) · [Status](../evidence/week-4/04-telegram-status.png) |
+| Dừng máy | Bot báo `stopping`; Console hiển thị Stopping/Stopped | [Telegram](../evidence/week-4/05-telegram-stop.png) · [EC2](../evidence/week-4/06-ec2-stopping.png) |
+| Bật lại máy | Bot báo `pending` rồi `/status` là `running`; Console hiển thị Running | [Telegram](../evidence/week-4/07-telegram-start.png) · [EC2](../evidence/week-4/08-ec2-running-after-start.png) |
+| Cấu hình và lịch sử alarm | Ngưỡng > 70%, 2/2 datapoints; History chuyển sang `OK` lúc 07:16:31 UTC ngày 01/01/2027 | [Cấu hình](../evidence/week-4/09-alarm-config.png) · [Lịch sử](../evidence/week-4/10-alarm-history.png) · [Đối chiếu tuần 3](../evidence/week-4/11-telegram-alarm-ok-week3.png) |
+| Kiểm thử lỗi mã xác nhận | Kiểm tra trường hợp mã xác nhận hết hạn và mã dùng lại | [Mã hết hạn](../evidence/week-4/12-confirmation-expired-code.png) · [Mã dùng lại](../evidence/week-4/13-confirmation-reused-code.png) |
+
+[Báo cáo tuần 4](week-4-report.docx) · [Báo cáo Markdown](week-4-report.md)
