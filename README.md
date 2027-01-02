@@ -2,6 +2,12 @@
 
 Nhóm dùng bot **@AWSOps_bot** để xem, bật và dừng máy EC2 trong AWS Academy Learner Lab tại us-east-1. Telegram gửi yêu cầu qua API Gateway đến Lambda. Hàm kiểm tra người gửi và tag của máy trước khi gọi EC2 qua Boto3.
 
+## Video demo
+
+[Xem demo ChatOps trên Telegram (5 phút 44 giây)](https://drive.google.com/file/d/1qeMw_XYSUwBzaE2QRwdfzdRMJPIhBzQo/view?usp=drive_link)
+
+Video giới thiệu kiến trúc ChatOps và cách điều khiển máy EC2 từ Telegram. Khi bật hoặc dừng máy, người dùng có 60 giây để xác nhận bằng mã dùng một lần.
+
 ## Lệnh Telegram
 
 | Lệnh | Kết quả |
